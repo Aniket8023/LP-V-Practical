@@ -1,0 +1,7 @@
+import java.rmi.*;
+
+public interface AddServerIntf extends Remote {
+
+    public int add(int a, int b) throws RemoteException;
+
+}

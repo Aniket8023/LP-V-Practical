@@ -1,0 +1,67 @@
+BEST SIMPLE PRACTICAL
+Step 1: Create Spring Boot Project
+
+Website:
+
+Spring Initializr
+
+Select:
+
+Option	Value
+Project	Maven
+Language	Java
+Spring Boot	Latest
+Dependency	Spring Web
+
+Generate project.
+
+Step 2: Open In VS Code
+
+Extract ZIP
+Open folder in VS Code
+
+Step 3: Create Controller
+
+Path:
+
+src/main/java/com/example/demo
+
+Create file:
+
+HelloController.java
+Step 4: Code
+package com.example.demo;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HelloController {
+
+    @GetMapping("/hello")
+    public String hello() {
+        return "Hello Web Service";
+    }
+}
+Step 5: Run Project
+
+Terminal me:
+
+mvn spring-boot:run
+
+OR
+
+VS Code me:
+
+Run Java
+Step 6: Open Browser
+
+Open:
+
+http://localhost:8080/hello
+
+Output:
+
+Hello Web Service
+
+🎉 Practical done.
